@@ -1,0 +1,20 @@
+{
+"type": "FeatureCollection",
+"name": "shp_est_linha_12",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::4674" } },
+"features": [
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "SAFIRA", "numero_linha": 12.0, "nome_est": "USP LESTE", "inaugura": 2008.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.500710667043109, -23.485479649437469 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "SAFIRA", "numero_linha": 12.0, "nome_est": "JARDIM HELENA-VILA MARA", "inaugura": 2008.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.420932336203265, -23.492704139767518 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "SAFIRA", "numero_linha": 12.0, "nome_est": "JARDIM ROMANO", "inaugura": 2008.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.385391322955869, -23.484822517510228 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "SAFIRA", "numero_linha": 12.0, "nome_est": "ARACARÉ", "inaugura": 1950.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.33908484414453, -23.499739412132552 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "SAFIRA", "numero_linha": 12.0, "nome_est": "COMENDADOR ERMELINO", "inaugura": 1926.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.482409202732931, -23.485142053994206 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "SAFIRA", "numero_linha": 12.0, "nome_est": "ENGENHEIRO GOULART", "inaugura": 1926.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.520098680699718, -23.498110419349704 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "SAFIRA", "numero_linha": 12.0, "nome_est": "ENGENHEIRO MANOEL FEIO", "inaugura": 1926.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.368380428450592, -23.479365717924335 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "SAFIRA", "numero_linha": 12.0, "nome_est": "ITAIM PAULISTA", "inaugura": 1926.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.401997027737579, -23.493853738912296 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "SAFIRA", "numero_linha": 12.0, "nome_est": "ITAQUAQUECETUBA", "inaugura": 1926.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.34788307651813, -23.486136125487945 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "SAFIRA", "numero_linha": 12.0, "nome_est": "SÃO MIGUEL PAULISTA", "inaugura": 1926.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.443723145011703, -23.490530008389054 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "SAFIRA", "numero_linha": 12.0, "nome_est": "BRÁS", "inaugura": 1867.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.616877077563565, -23.544021424571262 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "SAFIRA", "numero_linha": 12.0, "nome_est": "TATUAPÉ", "inaugura": 1981.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.576499047180462, -23.540100559923591 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "SAFIRA", "numero_linha": 12.0, "nome_est": "CALMON VIANA", "inaugura": 1926.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.3323640142061, -23.525557802485455 ] } }
+]
+}

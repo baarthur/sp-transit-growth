@@ -1,0 +1,22 @@
+{
+"type": "FeatureCollection",
+"name": "shp_est_linha_6",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::4674" } },
+"features": [
+{ "type": "Feature", "properties": { "empresa": "LINHAUNI", "nome_linha": "LARANJA", "numero_linha": 6.0, "nome_est": "SÃO JOAQUIM", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.639288440025027, -23.562655318879902 ] } },
+{ "type": "Feature", "properties": { "empresa": "LINHAUNI", "nome_linha": "LARANJA", "numero_linha": 6.0, "nome_est": "BELA VISTA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.644805440025038, -23.561739773828052 ] } },
+{ "type": "Feature", "properties": { "empresa": "LINHAUNI", "nome_linha": "LARANJA", "numero_linha": 6.0, "nome_est": "14 BIS", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.649247840025048, -23.556644844600516 ] } },
+{ "type": "Feature", "properties": { "empresa": "LINHAUNI", "nome_linha": "LARANJA", "numero_linha": 6.0, "nome_est": "HIGIENÓPOLIS-MACKENZIE", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.654509960025052, -23.550577332881595 ] } },
+{ "type": "Feature", "properties": { "empresa": "LINHAUNI", "nome_linha": "LARANJA", "numero_linha": 6.0, "nome_est": "FAAP-PACAEMBU", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.661356440025052, -23.546561651694869 ] } },
+{ "type": "Feature", "properties": { "empresa": "LINHAUNI", "nome_linha": "LARANJA", "numero_linha": 6.0, "nome_est": "PUC-CARDOSO DE ALMEIDA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.668905280025044, -23.538586689111735 ] } },
+{ "type": "Feature", "properties": { "empresa": "LINHAUNI", "nome_linha": "LARANJA", "numero_linha": 6.0, "nome_est": "PERDIZES", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.675896120025044, -23.53240463829032 ] } },
+{ "type": "Feature", "properties": { "empresa": "LINHAUNI", "nome_linha": "LARANJA", "numero_linha": 6.0, "nome_est": "SESC POMPEIA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.683555120025062, -23.527257906019919 ] } },
+{ "type": "Feature", "properties": { "empresa": "LINHAUNI", "nome_linha": "LARANJA", "numero_linha": 6.0, "nome_est": "ÁGUA BRANCA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.687903560025056, -23.521599832977682 ] } },
+{ "type": "Feature", "properties": { "empresa": "LINHAUNI", "nome_linha": "LARANJA", "numero_linha": 6.0, "nome_est": "SANTA MARINA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.691517240025057, -23.514507382192544 ] } },
+{ "type": "Feature", "properties": { "empresa": "LINHAUNI", "nome_linha": "LARANJA", "numero_linha": 6.0, "nome_est": "FREGUESIA DO Ó", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.693852200025049, -23.501439681912011 ] } },
+{ "type": "Feature", "properties": { "empresa": "LINHAUNI", "nome_linha": "LARANJA", "numero_linha": 6.0, "nome_est": "JOÃO PAULO I", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.691407080025058, -23.493101782454655 ] } },
+{ "type": "Feature", "properties": { "empresa": "LINHAUNI", "nome_linha": "LARANJA", "numero_linha": 6.0, "nome_est": "ITABERABA-HOSPITAL VILA PENTEADO", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.693590480025065, -23.485426850169699 ] } },
+{ "type": "Feature", "properties": { "empresa": "LINHAUNI", "nome_linha": "LARANJA", "numero_linha": 6.0, "nome_est": "VILA CARDOSO", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.699272720025071, -23.476241635153755 ] } },
+{ "type": "Feature", "properties": { "empresa": "LINHAUNI", "nome_linha": "LARANJA", "numero_linha": 6.0, "nome_est": "BRASILÂNDIA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.698308280025067, -23.470414282144141 ] } }
+]
+}

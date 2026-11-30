@@ -1,0 +1,25 @@
+{
+"type": "FeatureCollection",
+"name": "shp_est_linha_7",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::4674" } },
+"features": [
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "JUNDIAÍ", "inaugura": 1867.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.872283713036026, -23.195174701501081 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "ÁGUA BRANCA", "inaugura": 1867.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.68904492759421, -23.521435350947772 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "BALTAZAR FIDELIS", "inaugura": 1955.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.723619496829045, -23.309891627243292 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "BOTUJURU", "inaugura": 1908.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.767734805609024, -23.235826448762044 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "CAIEIRAS", "inaugura": 1883.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.751635608781804, -23.36627626706581 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "CAMPO LIMPO PAULISTA", "inaugura": 1881.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.785291396922538, -23.206688793090695 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "FRANCISCO MORATO", "inaugura": 1867.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.742544360661036, -23.281684832728619 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "FRANCO DA ROCHA", "inaugura": 1888.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.7253915676365, -23.327879052758622 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "JARAGUÁ", "inaugura": 1891.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.738416650272121, -23.455449667280266 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "LAPA", "inaugura": 1899.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.703658717240806, -23.517734142612976 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "LUZ", "inaugura": 1867.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.635115220136598, -23.534960808013157 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "PERUS", "inaugura": 1867.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.753753009611749, -23.404773903832009 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "PIQUERI", "inaugura": 1960.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.714866315967065, -23.502892716190217 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "PIRITUBA", "inaugura": 1885.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.726029038119393, -23.488520106563772 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "VÁRZEA PAULISTA", "inaugura": 1891.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.829090563884648, -23.208987477932251 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "VILA CLARICE", "inaugura": 1955.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.744163964008386, -23.469902950969402 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "VILA AURORA", "inaugura": 2013.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.747370932883243, -23.437452950561298 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "RUBI", "numero_linha": 7.0, "nome_est": "PALMEIRAS-BARRA FUNDA", "inaugura": 1988.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.667496230423531, -23.525327232768831 ] } }
+]
+}

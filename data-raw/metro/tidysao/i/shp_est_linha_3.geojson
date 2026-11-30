@@ -1,0 +1,25 @@
+{
+"type": "FeatureCollection",
+"name": "shp_est_linha_3",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::4674" } },
+"features": [
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "CORINTHIANS-ITAQUERA", "inaugura": 1988.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.471077720024951, -23.542305252163974 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "ARTUR ALVIM", "inaugura": 1988.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.484589960024955, -23.540288389485365 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "PATRIARCA", "inaugura": 1988.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.501381800024959, -23.531182749064026 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "GUILHERMINA-ESPERANÇA", "inaugura": 1988.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.516548240024967, -23.529262920988632 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "VILA MATILDE", "inaugura": 1988.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.531005480024973, -23.531877365765627 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "PENHA", "inaugura": 1986.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.542349080024977, -23.533481290867226 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "CARRÃO", "inaugura": 1986.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.564155360025005, -23.537851017025119 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "TATUAPÉ", "inaugura": 1981.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.576284480024988, -23.540439878036313 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "BELÉM", "inaugura": 1981.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.590107760025006, -23.543022582463774 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "BRESSER-MOOCA", "inaugura": 1980.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.607540040025022, -23.546476340240474 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "BRÁS", "inaugura": 1979.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.615908960025031, -23.54788438468622 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "PEDRO II", "inaugura": 1979.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.625909400025023, -23.549715496455867 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "SÉ", "inaugura": 1979.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.633134600025031, -23.550921372840584 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "ANHANGABAÚ", "inaugura": 1982.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.638885600025027, -23.547947583796184 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "REPÚBLICA", "inaugura": 1982.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.643149080025033, -23.543893868662348 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "SANTA CECÍLIA", "inaugura": 1982.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.648879560025044, -23.539638042863174 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "MARECHAL DEODORO", "inaugura": 1988.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.656026640025047, -23.533518257322847 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "VERMELHA", "numero_linha": 3.0, "nome_est": "PALMEIRAS-BARRA FUNDA", "inaugura": 1988.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.667372760025046, -23.525947673544859 ] } }
+]
+}

@@ -1,0 +1,22 @@
+{
+"type": "FeatureCollection",
+"name": "shp_est_linha_19",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::4674" } },
+"features": [
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "CELESTE", "numero_linha": 19.0, "nome_est": "CURUÇÁ", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.587162342096278, -23.515066820590405 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "CELESTE", "numero_linha": 19.0, "nome_est": "CATUMBI", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.604040103138303, -23.530294522262587 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "CELESTE", "numero_linha": 19.0, "nome_est": "SÃO BENTO", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.635748054454382, -23.543687798499253 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "CELESTE", "numero_linha": 19.0, "nome_est": "VILA AUGUSTA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.53536194885293, -23.477383496806006 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "CELESTE", "numero_linha": 19.0, "nome_est": "JARDIM JAPÃO", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.575550758256533, -23.502320520401895 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "CELESTE", "numero_linha": 19.0, "nome_est": "VILA MARIA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.593486536670035, -23.522955616466991 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "CELESTE", "numero_linha": 19.0, "nome_est": "DUTRA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.546224329033365, -23.487799638062214 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "CELESTE", "numero_linha": 19.0, "nome_est": "PARI", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.624720965766329, -23.539629683111869 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "CELESTE", "numero_linha": 19.0, "nome_est": "SILVA TELES", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.612272848087017, -23.533483008858529 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "CELESTE", "numero_linha": 19.0, "nome_est": "BOSQUE MAIA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.526508119104101, -23.462411840722062 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "CELESTE", "numero_linha": 19.0, "nome_est": "GUARULHOS", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.529341515777389, -23.470366407114753 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "CELESTE", "numero_linha": 19.0, "nome_est": "JARDIM BRASIL", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.573926044946482, -23.490145766745115 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "CELESTE", "numero_linha": 19.0, "nome_est": "ITAPEGICA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.554901830462349, -23.490125234451597 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "CELESTE", "numero_linha": 19.0, "nome_est": "JARDIM JULIETA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.564252131304556, -23.486195876045972 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "CELESTE", "numero_linha": 19.0, "nome_est": "ANHANGABAÚ", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.639584998260752, -23.549741870634072 ] } }
+]
+}

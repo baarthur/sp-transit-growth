@@ -1,0 +1,63 @@
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+.RDataTmp
+
+# User-specific files
+.Ruserdata
+
+# RStudio files
+.Rproj.user/
+
+# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3
+.httr-oauth
+
+# knitr and R markdown default cache directories
+*_cache/
+/cache/
+
+# Temporary files created by R markdown
+*.utf8.md
+*.knit.md
+
+# R stuff
+.Renviron
+.Rprofile
+
+# macos things
+.DS_Store
+
+# data sources
+data/*
+
+# drafts
+brig/
+z_old/
+z_old.zip
+old_git
+
+# some output shenanigans
+output/src/code/report_files/*
+
+/.quarto/
+.positai
+
+# Regenerable local package libraries and Java environments
+/flextable/
+/rjavaenv/
+
+# Quarto/LaTeX manuscript build artifacts
+/manuscript/*_files/
+/manuscript/*.tex
+/manuscript/*.spl
+/manuscript/*.aux
+/manuscript/*.log
+/manuscript/*.bbl
+/manuscript/*.blg
+/manuscript/*.synctex.gz
+
+# Local routing inputs and generated network files
+/data-raw/r5r/

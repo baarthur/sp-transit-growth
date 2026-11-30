@@ -1,0 +1,20 @@
+{
+"type": "FeatureCollection",
+"name": "shp_est_linha_4",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::4674" } },
+"features": [
+{ "type": "Feature", "properties": { "empresa": "VIAQUATRO", "nome_linha": "AMARELA", "numero_linha": 4.0, "nome_est": "VILA SÔNIA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.734757523393633, -23.593417617284729 ] } },
+{ "type": "Feature", "properties": { "empresa": "VIAQUATRO", "nome_linha": "AMARELA", "numero_linha": 4.0, "nome_est": "CHÁCARA DO JÓQUEI", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.74378240002509, -23.601542846210396 ] } },
+{ "type": "Feature", "properties": { "empresa": "VIAQUATRO", "nome_linha": "AMARELA", "numero_linha": 4.0, "nome_est": "TABOÃO DA SERRA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.760537880025097, -23.607574191001959 ] } },
+{ "type": "Feature", "properties": { "empresa": "VIAQUATRO", "nome_linha": "AMARELA", "numero_linha": 4.0, "nome_est": "LUZ", "inaugura": 2011.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.634491800025032, -23.536154730958479 ] } },
+{ "type": "Feature", "properties": { "empresa": "VIAQUATRO", "nome_linha": "AMARELA", "numero_linha": 4.0, "nome_est": "REPÚBLICA", "inaugura": 2011.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.643025240025032, -23.54458214767438 ] } },
+{ "type": "Feature", "properties": { "empresa": "VIAQUATRO", "nome_linha": "AMARELA", "numero_linha": 4.0, "nome_est": "PAULISTA", "inaugura": 2010.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.662186600025045, -23.555075852389933 ] } },
+{ "type": "Feature", "properties": { "empresa": "VIAQUATRO", "nome_linha": "AMARELA", "numero_linha": 4.0, "nome_est": "FARIA LIMA", "inaugura": 2010.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.693987920025066, -23.567158209537428 ] } },
+{ "type": "Feature", "properties": { "empresa": "VIAQUATRO", "nome_linha": "AMARELA", "numero_linha": 4.0, "nome_est": "PINHEIROS", "inaugura": 2011.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.701695520025069, -23.567183452480283 ] } },
+{ "type": "Feature", "properties": { "empresa": "VIAQUATRO", "nome_linha": "AMARELA", "numero_linha": 4.0, "nome_est": "BUTANTÃ", "inaugura": 2011.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.708239600025067, -23.571992887013593 ] } },
+{ "type": "Feature", "properties": { "empresa": "VIAQUATRO", "nome_linha": "AMARELA", "numero_linha": 4.0, "nome_est": "FRADIQUE COUTINHO", "inaugura": 2014.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.684164960025065, -23.56616861636013 ] } },
+{ "type": "Feature", "properties": { "empresa": "VIAQUATRO", "nome_linha": "AMARELA", "numero_linha": 4.0, "nome_est": "HIGIENÓPOLIS-MACKENZIE", "inaugura": 2018.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.65226140002504, -23.548951505009093 ] } },
+{ "type": "Feature", "properties": { "empresa": "VIAQUATRO", "nome_linha": "AMARELA", "numero_linha": 4.0, "nome_est": "OSCAR FREIRE", "inaugura": 2018.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.672083720025057, -23.560518157195023 ] } },
+{ "type": "Feature", "properties": { "empresa": "VIAQUATRO", "nome_linha": "AMARELA", "numero_linha": 4.0, "nome_est": "SÃO PAULO-MORUMBI", "inaugura": 2018.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.723830117272556, -23.586388925038339 ] } }
+]
+}

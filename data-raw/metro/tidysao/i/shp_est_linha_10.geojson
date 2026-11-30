@@ -1,0 +1,20 @@
+{
+"type": "FeatureCollection",
+"name": "shp_est_linha_10",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::4674" } },
+"features": [
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "TURQUESA", "numero_linha": 10.0, "nome_est": "PREFEITO CELSO DANIEL-SANTO ANDRÉ", "inaugura": 1867.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.528294564420875, -23.652079971975997 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "TURQUESA", "numero_linha": 10.0, "nome_est": "CAPUAVA", "inaugura": 1920.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.490109191740977, -23.658349384421264 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "TURQUESA", "numero_linha": 10.0, "nome_est": "GUAPITUBA", "inaugura": 1983.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.448848656286081, -23.692031052006843 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "TURQUESA", "numero_linha": 10.0, "nome_est": "IPIRANGA", "inaugura": 1886.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.596650829386206, -23.582494519307989 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "TURQUESA", "numero_linha": 10.0, "nome_est": "MAUÁ", "inaugura": 1920.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.4615400959268, -23.66826621893053 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "TURQUESA", "numero_linha": 10.0, "nome_est": "MÓOCA", "inaugura": 1898.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.608352316714971, -23.558066376596738 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "TURQUESA", "numero_linha": 10.0, "nome_est": "PREFEITO SALADINO", "inaugura": 1952.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.536938885645654, -23.637812161148055 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "TURQUESA", "numero_linha": 10.0, "nome_est": "RIBEIRÃO PIRES", "inaugura": 1885.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.414541429593939, -23.713827153926797 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "TURQUESA", "numero_linha": 10.0, "nome_est": "RIO GRANDE DA SERRA", "inaugura": 1867.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.391597167666099, -23.743504188480816 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "TURQUESA", "numero_linha": 10.0, "nome_est": "SÃO CAETANO", "inaugura": 1883.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.570058118282176, -23.609844754489203 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "TURQUESA", "numero_linha": 10.0, "nome_est": "TAMANDUATEÍ", "inaugura": 1947.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.589416394509705, -23.592753670022983 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "TURQUESA", "numero_linha": 10.0, "nome_est": "UTINGA", "inaugura": 1883.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.544172348369443, -23.626254781579366 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "TURQUESA", "numero_linha": 10.0, "nome_est": "BRÁS", "inaugura": 1867.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.616496803079642, -23.544688800074265 ] } }
+]
+}

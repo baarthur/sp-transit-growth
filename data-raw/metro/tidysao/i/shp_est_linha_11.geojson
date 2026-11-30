@@ -1,0 +1,23 @@
+{
+"type": "FeatureCollection",
+"name": "shp_est_linha_11",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::4674" } },
+"features": [
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "CORINTHIANS-ITAQUERA", "inaugura": 2000.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.471143737368102, -23.542060269681613 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "DOM BOSCO", "inaugura": 2000.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.445766271635804, -23.542572878789574 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "JOSÉ BONIFÁCIO", "inaugura": 2000.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.431315775658064, -23.539372960722169 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "GUAIANAZES", "inaugura": 2000.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.415611749623309, -23.542318400971126 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "ANTONIO GIANETTI NETO", "inaugura": 2000.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.383669997896078, -23.554349408169521 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "BRÁS CUBAS", "inaugura": 1929.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.225530397225207, -23.536300627226723 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "CALMON VIANA", "inaugura": 1926.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.332388753538261, -23.525682649569461 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "ESTUDANTES", "inaugura": 1976.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.184863171908759, -23.515654321248078 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "FERRAZ DE VASCONCELOS", "inaugura": 1926.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.368269419571902, -23.540750514132142 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "JUNDIAPEBA", "inaugura": 1914.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.258130480618668, -23.542798856113251 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "MOGI DAS CRUZES", "inaugura": 1875.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.19797890014118, -23.521772565656079 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "POÁ", "inaugura": 1875.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.343630276757182, -23.525414747996017 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "SUZANO", "inaugura": 1875.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.308034016147317, -23.533975101204181 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "TATUAPÉ", "inaugura": 1981.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.576456989455529, -23.540227687130969 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "BRÁS", "inaugura": 1867.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.616684669522918, -23.544322179827407 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "CORAL", "numero_linha": 11.0, "nome_est": "LUZ", "inaugura": 1867.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.635292497584899, -23.535180202114873 ] } }
+]
+}

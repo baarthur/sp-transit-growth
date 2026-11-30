@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "shp_linha_NA",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::4674" } },
+"features": [
+
+]
+}

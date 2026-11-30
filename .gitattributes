@@ -1,0 +1,34 @@
+# Basic .gitattributes for a R repo.
+
+# Source files
+# ============
+*.Rdata binary
+*.RData binary
+*.rda   binary
+*.rdb   binary
+*.rds   binary
+*.Rd    text
+*.Rdx   binary
+*.Rmd	  text
+*.R  	  text
+*.Rproj text
+*.[Rr]md   linguist-detectable
+*.yml   text
+
+# Linguist detectability
+# ============
+*.html linguist-detectable=false
+*.lua linguist-detectable=false
+*.js linguist-detectable=false
+*.json linguist-detectable=false
+*.bib linguist-detectable=false
+*.csl linguist-detectable=false
+*.cls linguist-detectable=false
+*.bib linguist-detectable=false
+*.tex linguist-detectable=false
+*.css linguist-detectable=false
+*.scss linguist-detectable=false
+
+*.[Rr]md linguist-language=R
+*.nb.html linguist-vendored
+*.qmd linguist-language=R

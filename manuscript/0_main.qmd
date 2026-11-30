@@ -1,0 +1,149 @@
+---
+title: Rapid Transit, Labor Market, and Business Growth
+subtitle: The case of São Paulo, Brazil
+author:
+  - name: Arthur Bazolli
+    email: baarthur0@outlook.com
+    affiliations:
+        - id: ufjf
+          name: Federal University of Juiz de Fora
+          department: Department of Economics
+          address: Rua José Lourenço Kelmer, S/N
+          city: Juiz de Fora
+          state: Minas Gerais, Brazil
+          postal-code: "36036-900"
+        - id: ipea
+          name: Institute of Applied Economics Research (IPEA)
+          department: Data Science (COCD)
+          address: SEPS 702/902 Bloco C Torre B
+          city: Brasília
+          state: Distrito Federal, Brazil
+          postal-code: "70390-025"
+    attributes:
+        corresponding: true
+  - name: Admir Antonio Betarelli Junior
+    email: admir.betarelli@ufjf.br
+    affiliations:
+        - id: ufjf
+  - name: Ricardo da Silva Freguglia
+    email: ricardo.freguglia@ufjf.br
+    affiliations:
+        - id: ufjf
+abstract: |
+  The São Paulo Metropolitan Region underwent a series of rapid transit investments since the mid-2000s that increased the region’s rail network by around 20 percent. We examine the impact of this expansion on wages, employment, and the emergence of new firms using unique geolocated employer-employee data from an annual administrative survey conducted by the Brazilian Ministry of Labor from 2006 to 2017. To account for spatial differences, we estimate the impact separately for each transit line, whereas our staggered difference-in-differences approach assesses treatment timing heterogeneities. Our results indicate an 11.3 percent increase in employment and a 9 percent rise in new firms, with no significant change in wages. The average number of workers per firm remained constant, suggesting that employment gains stemmed from new companies rather than the expansion of existing ones. The effects varied between transit lines with the most substantial impacts observed for Line 9, in one of the less developed regions of São Paulo. Beyond providing unique empirical evidence for São Paulo, this study contributes a framework for applying the novel staggered Difference-in-Differences (DiD) method in the context of transit policy, emphasizing spatial characteristics.
+keywords: 
+  - Agglomeration economies
+  - labor market
+  - rapid transit
+  - place-based policies
+JEL: 
+  - R41
+  - J61
+  - O18. 
+date: February 2025
+
+bibliography: refs.bib
+
+format:
+  elsevier-pdf:
+    keep-tex: true
+    journal:
+      name: Journal of Urban Economics
+      formatting: doubleblind
+      model: 1p # Don't set a model with preprint
+      cite-style: number
+---
+
+```{r}
+#| label: setup
+#| include: false
+
+library(dplyr)
+library(purrr)
+library(ggplot2)
+
+library(did)
+library(Matrix)
+
+library(tinytable)
+library(modelsummary)
+```
+
+```{r}
+#| label: load_data
+#| echo: false
+
+lines <- c("All", "Line 02", "Linha 04", "Linha 09", "Linha 12")
+
+did_hex_tables <- readRDS("../data/metrics/did_hex_tables.RDS")
+did_tables <- readRDS("../data/metrics/did_tables.RDS")
+
+did_hex <- readRDS("../data/metrics/did_hex_with_ants.RDS")
+did <- readRDS("../data/metrics/did_with_ants.RDS")
+```
+
+
+
+
+# Introduction
+
+Cities have long been investigated as powerhouses of economic growth, giving rise to theories on agglomeration economies---increasing returns associated with urbanization and density [@duranton2004; @krugman1991---but they can only grow as far as transport infrastructure catches up; therefore, transport lies at the core of agglomeration economies. Local labor markets are fragmented when workers cannot reach employment centers due to long commutes or when job searching is too expensive [@duranton1998; @gobillon2007; @white1999]. Contemporary works hypothesize clear causal paths from agglomeration mechanisms to wages, output, and welfare through microfounded models, often unifying labor and real estate markets. Duranton and Puga [@duranton2004] divide Marshall’s @marshall1890 three broad agglomeration sources—sharing, matching, and learning—into separate mechanisms that can also take place in different stances. They can all relate to rapid transit improvements, but the effect is the clearest for labor sharing and firm-worker matching.
+
+Consider a rapid transit investment that increases the number of workers that can reach a given location (that is, increases the labor pool). First, this leads to greater returns in labor-intensive intermediary input firms and an increase in the variety of such inputs, a concept similar to Jacobs’ [@jacobs1969] argument of greater product diversity in denser environments. These inputs are used in the final goods industry, which becomes more productive when they have more inputs and suppliers. Second, this accessibility improvement also increases the probability of workers finding firms that match their abilities (greater match probability), since both daily commute becomes feasible for a larger part of the population and the job search process becomes less costly. 
+
+At the same time, the quality of the match increases, e.g. when the number of workers versed in a very specific task becomes available with the increased pool. While the economic impact of transport infrastructure in the urban environment has accessibility gains as its main transmission channel, these investments also signal to agents which regions are prioritized by the government in terms of urban transformation; as a result, some economic growth (such as real estate development) stem from signaling rather than changes in accessibility [@credit2019]. This is a purely external benefit (i.e., external to the firm), whereas agglomeration economies imply that the rest of the agents also enjoy accessibility-led gains (e.g., larger consumer market) in a connected urban system.
+
+Empirical evidence backs up the theory: a meta-analysis of 189 studies found that a 10 percent increase in economic density is associated on average with annual per capita welfare gains of US\$270 and losses of US\$93—over a third in congestion costs, and an additional US$240 burden for individuals living under rent. While most estimates correspond to the urban reality of developed nations, the scarce quantitative literature on emerging economies points to higher negative externalities, a consequence of poor infrastructure such as irregular or limited transport networks [@ahlfeldt2018]. Gonzalez-Navarro and Turner [@gonzales-navarro2018] investigated over 600 cities worldwide and found evidence that while subway networks do not increase overall city size, sprawl eﬀects are smaller than for highways; moreover, ridership data suggest a migration from other transport modes. Subways are also a source of positive environmental and health externalities. Gendron-Carrier et al. @gendron-carrier2022 analyzed 58 new subways across the globe and for 23 of them, air pollution fell consistently in the years following system openings, especially for the most polluted cities. They also can avoid deaths provoked by respiratory diseases.
+
+In the Brazilian context, investment in transport infrastructure has failed to keep pace with urbanization trends: Between 2011 and 2021, the country’s largest metropolitan regions experienced a seven percent to 20 percent population growth. The motorization rate, in turn, increased between 22 percent and 57 percent. In all metropolitan regions in the country, no more than 20 percent of the population lives near medium- and high-capacity public transport stations. In the biggest cities, investments summing to R$ 454 billion (adjusted for inflation) are necessary for public transport to attend to commuting needs and reach decarbonization policies [@santos2015]. Although the country’s history of low investment in rapid transit results from fiscal restrictions and policies prioritizing the automobile, there have been efforts to include public transport in the federal budget since the 2000s, especially after Brazil was announced as the host of the 2014 World Cup. The most notable example is the São Paulo Metropolitan Region (RMSP), South America’s most developed financial center and the world’s seventh-largest urban area [@unitednations2019]. From 2006 to 2019, the region gained 31 new rapid transit stations in 62 kilometers, distributed in seven heavy rail lines and one monorail line. 
+
+Despite the relevance of São Paulo’s local labor market, few studies have analyzed the economic impact of its transport network. Haddad et al. (2015) estimated the impact of the network on the GDP through a computable general equilibrium approach, whereas Boisjoly (2017) provided an analysis of the relationship between access to opportunities, informality, and employment likelihood. No study, however, analyzed the impact of specific rapid transit interventions on labor market outcomes. We contribute to closing this gap by analyzing the impact on wages, employment, and the number of firms of four interventions between 2006 and 2017: the eastbound expansion in the subway (Metrô) Line 2, the new subway Line 4, infill stations in regional metro (CPTM) Line 12, and the southbound expansion in CPTM Line 9. Although they were constrained to the limits of the capital, some of them are close to other municipalities in RMSP, which were also included.
+
+Our data come from the official government employer-employee dataset, which covers formal job relationships and allows the construction of a counterfactual scenario. based on firms located farther away from transit stations. After geolocating addresses, our estimation strategy involves selecting firms for the treatment category if their walking distance to a new station is up to 30 minutes. Those between 31 and 60 minutes are part of the control group, and the remainder are not included. Walking times were calculated using the r5r routing algorithm, based on the paths provided by OpenStreetMap. The analysis is conducted at two levels: at the firm and a spatial hexagonal grid with 10-hectare cells.
+
+Two estimation techniques under the difference-in-differences (DiD) category are employed to recover the impacts: the standard two-way fixed effects (TWFE) in the static and dynamic (event study) version, for reference, and the novel staggered approach of Callaway and Sant’Anna (2021a). As Goodman-Bacon (2021) pointed out, the latter has the advantage of being free from cross-period contamination, an issue that arises in TWFE settings. This is possible since separate parameters are estimated over time and for each treatment cohort (defined by the time units get treated). Besides, parallel trends assumptions are less strict than using TWFE. 
+
+In large urban agglomerations, urban dynamics vary between different regions (White, 1999), which in turn affects local labor markets. To deal with spatial heterogeneity, we estimate five different models, one for each line and a joint specification. This allowed us to compare regions, in addition to the two levels of analysis (firm and hexagon). We summarize the group-time parameters in three aggregation schemes: an overall parameter for the whole period, average effects by cohort, and average effect by length of exposure regardless of cohort.
+
+Our overall findings at the hexagon level resonate with the Latin American body of literature for increases in employment (estimated at 11.3 percent) and the number of firms (9 percent), whereas the lack of impacts on wages is more aligned with the European case. The biggest differences arise at the firm level and when lines are disaggregated: we found negative impacts for the average wage in firms near Line 2 (-1.98 percent) and the average number of workers in firms close to Line 12 (-7.23 percent). However, employment at the hexagon level did not change for the latter, suggesting a compositional change in the distribution of average workers per firm.
+
+Our contribution is threefold. First, we provide evidence of how local transit policy performed in generating outcomes out of rapid transit expansion. Moreover, the case of São Paulo is worth analyzing not only for the city’s importance in the local and global economies but also as it presents a unique case of commitment (albeit with shortcomings) in rapid transit expansion throughout the last five decades, especially in the Latin American context. Since the inauguration of the city’s first subway line in 1974 and the restructuring of suburban rails in the 1990s-2000s period, the metropolitan area now enjoys a 372-kilometer network that carried over 7.9 million daily passengers, as of 2019 (CPTM, 2020), highlighting its role in integrating the region’s labor market.
+
+Second, we contribute to the literature on applied econometrics and place-based policies in urban and labor economics by employing the novel staggered Difference-in-Differences (DiD) framework developed by Callaway and Sant’Anna (2021b), utilizing rich geolocated data.
+
+A final contribution regards the research design concerning treatment selection. While other works delimit treatment regions inside distance buffers, this study uses isochrones, which are calculated using real paths between a firm and a station, and therefore provides more precise delimitation of the study area, preventing incorrect selection of a firm for the treatment and control group.
+
+
+
+
+# Results
+
+```{r}
+#| label: fig-firms-hex
+#| fig-cap: Number of firms
+
+did_hex
+```
+
+
+```{r}
+#| label: fig-meaningless
+#| fig-cap: A meaningless scatterplot
+#| fig-width: 5
+#| fig-height: 5
+#| fig-align: center
+#| out-width: 50%
+#| echo: false
+
+plot(runif(25), runif(25))
+```
+
+```{r}
+#| label: tbl-simple
+#| tbl-cap: Caption centered above table
+#| echo: true
+
+knitr::kable(head(mtcars)[,1:4])
+```
+
+# References {-}

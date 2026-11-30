@@ -1,0 +1,26 @@
+{
+"type": "FeatureCollection",
+"name": "shp_est_linha_15",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::4674" } },
+"features": [
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "VILA PRUDENTE", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.583787960024999, -23.584749549183719 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "JACU-PÊSSEGO", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.44396576002493, -23.594673271263378 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "BOA ESPERANÇA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.456665480024938, -23.596880970122186 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "IPIRANGA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.596851280025, -23.582596415305577 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "JARDIM COLONIAL", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.468991160024942, -23.598996920878431 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "JARDIM MARILU", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.424077200024918, -23.594250497938436 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "JARDIM PEDRA BRANCA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.415235240024913, -23.582529932825643 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "CIDADE TIRADENTES", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.409482080024915, -23.582904242996552 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "HOSPITAL CIDADE TIRADENTES", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.402201800024905, -23.599001704328369 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "ORATÓRIO", "inaugura": 2014.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.561899960024995, -23.582177562985564 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "VILA PRUDENTE", "inaugura": 2014.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.583787960024999, -23.584749549183737 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "SÃO LUCAS", "inaugura": 2018.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.544369400024983, -23.589294571457678 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "VILA TOLSTÓI", "inaugura": 2018.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.527095160024977, -23.60092051416413 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "VILA UNIÃO", "inaugura": 2018.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.516113000024966, -23.602869809446343 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "CAMILO HADDAD", "inaugura": 2018.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.537693200024982, -23.59541291390228 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "SÃO MATEUS", "inaugura": 2018.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.476682233553852, -23.612087562482746 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "FAZENDA DA JUTA", "inaugura": 2021.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.487471898431416, -23.611688272787649 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "SAPOPEMBA", "inaugura": 2021.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.501427226370211, -23.614753001984145 ] } },
+{ "type": "Feature", "properties": { "empresa": "METRO", "nome_linha": "PRATA", "numero_linha": 15.0, "nome_est": "JARDIM PLANALTO", "inaugura": 2021.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.50705247667937, -23.607390748880718 ] } }
+]
+}

@@ -1,0 +1,24 @@
+{
+"type": "FeatureCollection",
+"name": "shp_est_linha_13",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::4674" } },
+"features": [
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "BONSUCESSO", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.413304369217997, -23.422089016146295 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "JARDIM PRESIDENTE DUTRA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.4248930068525, -23.417123744827407 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "SÃO JOÃO", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.456905701072493, -23.416458147874 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "JARDIM DOS EUCALIPTOS", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.492666061622103, -23.417909907826594 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "CANGAÍBA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.536025194615192, -23.502828177128997 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "GABRIELA MISTRAL", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.550807178120657, -23.519383703810579 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "GUAIAÚNA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.553478817408802, -23.533223559034202 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "SERRA DE BOTUCATU", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.553491686113297, -23.540989705872892 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "ITAPURA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.565355960166997, -23.548664097854601 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "DEMÉTRIO RIBEIRO", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.578715408871901, -23.551003401263493 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "SAPUCAIA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.590735594347002, -23.553535849945195 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "PARQUE DA MOOCA", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.60412882075169, -23.566654848597707 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "DOM PEDRO I", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.610728691410898, -23.574458321415804 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "BOM PASTOR", "inaugura": null, "status": "Never treated" }, "geometry": { "type": "Point", "coordinates": [ -46.607701, -23.583528 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "GUARULHOS CECAP", "inaugura": 2018.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.493644209949203, -23.447346131329766 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "AEROPORTO GUARULHOS", "inaugura": 2018.0, "status": "Treated" }, "geometry": { "type": "Point", "coordinates": [ -46.493772201008419, -23.433132536088443 ] } },
+{ "type": "Feature", "properties": { "empresa": "CPTM", "nome_linha": "JADE", "numero_linha": 13.0, "nome_est": "ENGENHEIRO GOULART", "inaugura": 1926.0, "status": "Always treated" }, "geometry": { "type": "Point", "coordinates": [ -46.520127424164812, -23.498042057330593 ] } }
+]
+}
